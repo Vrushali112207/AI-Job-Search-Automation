@@ -6,7 +6,7 @@ An AI-powered job search automation workflow designed to streamline job discover
 
 Understand the purpose, features, technology stack and objectives of the automation project.
 
-*[Read Project Overview*](/project-overview.md)**
+**[Read Project Overview](/project-overview.md)**
 
 ## Documentation
 
