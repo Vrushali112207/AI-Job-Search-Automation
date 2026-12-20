@@ -3,5 +3,5 @@ job search automation workflow.
 
 ## Documentation
 
-- [User Guide](./README.md)
+- [User Guide](./)
 
