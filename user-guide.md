@@ -45,23 +45,25 @@ You don't need to do anything here — but for transparency:
  1. Your resume is parsed and scored for ATS compatibility.
  2. If your resume qualifies, the system searches LinkedIn and Naukri in parallel for matching jobs.
  3. Results are filtered to remove duplicates and expired listings.
- 4. Rejected or expired listings are logged separately (not shown to you, but tracked for quality).
+ 4. Rejected or expired listings are logged separately.
  
- ### 6. Check Your Email
+### 6. Check Your Email
  
  Within a few minutes, you'll receive an email digest containing:
  - Job title, Posted,Source for each match
  - A direct link to apply
 
- ## Frequently Asked Questions
- ### Q: Why didn't I receive any results?
-  Your resume may not have met the minimum ATS score threshold, or no matching jobs were found for your title/location combination. Try broadening your location or adjusting your target   title.
+### Frequently Asked Questions
+ 
+### Q: Why didn't I receive any results?
+  Your resume may not have met the minimum ATS score threshold, or no matching jobs were found for your title/location combination. 
+  Try broadening your location or adjusting your target title.
 
- ### Q: Can I upload a Word document instead of a PDF?
+### Q: Can I upload a Word document instead of a PDF?
   No — only PDF is currently supported.
 
 ### Q: Is my resume data stored?
- No — Its not stored.
+  No — Its not stored.
 
 ## Troubleshooting
 
