@@ -30,7 +30,7 @@ This project demonstrates how multiple services can be integrated to automate di
 
 For detailed instructions on the workflow, configuration, integrations and usage, refer to the published documentation.
 
-**[View AI Job Search Automation User Guide](/README.md)**
+**[View AI Job Search Automation User Guide](/user-guide.md)**
 
 ## Project Objective
 
