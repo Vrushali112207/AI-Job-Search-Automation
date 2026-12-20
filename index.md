@@ -5,5 +5,5 @@ job search automation workflow.
 
 ## Documentation
 
-- [User Guide](user-guide.md)
-- [Workflow Overview](workflow.md)
+- [User Guide](README.md)
+
