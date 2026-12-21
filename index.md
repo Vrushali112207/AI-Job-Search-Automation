@@ -1,3 +1,6 @@
+---
+layout: default
+---
 # AI Job Search Automation
 
 An AI-powered job search automation workflow designed to streamline job discovery, evaluate job opportunities and organize application-related information using AI and automation tools.
