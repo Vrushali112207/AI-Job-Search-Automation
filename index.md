@@ -2,8 +2,6 @@
 layout: default
 ---
 
-# AI Job Search Automation
-
 An AI-powered job search automation workflow designed to streamline job discovery, evaluate job opportunities and organize application-related information using AI and automation tools.
 
 ## Project Overview
@@ -30,7 +28,7 @@ This project demonstrates how multiple services can be integrated to automate di
 | Gmail API | Email integration |
 | Google Sheets API | Job information management |
 
-# AI-Job-Search-Automation-User-Guide
+# User-Guide
 This user guide describes how we can search a job automatically using AI
 ## Overview
 This tool automates job searching by parsing your resume, scoring it against job requirements, scraping matching roles from LinkedIn and Naukri, and delivering a filtered list straight to your inbox — so you don't have to manually browse job boards.
